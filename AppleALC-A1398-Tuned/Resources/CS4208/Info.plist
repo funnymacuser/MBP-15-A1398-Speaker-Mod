@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>Author</key>
-	<string>Custom A1398 DSP Tuned</string>
+	<string>Custom MacBook12 2015 Bass DSP Tuned</string>
 	<key>CodecID</key>
 	<integer>16904</integer>
 	<key>CodecName</key>
@@ -14,11 +14,11 @@
 		<array>
 			<dict>
 				<key>Comment</key>
-				<string>Cirrus Logic CS4208 - MacBookPro11,x Layout 128 Tuned</string>
+				<string>Cirrus Logic CS4208 - MacBook8,1 Layout 100 Bass Tuned</string>
 				<key>Id</key>
-				<integer>128</integer>
+				<integer>100</integer>
 				<key>Path</key>
-				<string>layout128.xml.zlib</string>
+				<string>layout100.xml.zlib</string>
 			</dict>
 		</array>
 		<key>Platforms</key>
@@ -28,7 +28,7 @@
 	<array/>
 	<key>Revisions</key>
 	<array>
-		<integer>1049344</integer>
+		<integer>1049601</integer>
 	</array>
 	<key>Vendor</key>
 	<string>CirrusLogic</string>
