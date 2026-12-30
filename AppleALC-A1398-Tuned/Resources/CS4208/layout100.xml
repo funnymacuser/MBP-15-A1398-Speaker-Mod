@@ -141,7 +141,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1116209152</integer>
+											<integer>1114636288</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -157,7 +157,7 @@
 											<key>5</key>
 											<integer>1</integer>
 											<key>6</key>
-											<integer>1116209152</integer>
+											<integer>1114636288</integer>
 											<key>7</key>
 											<integer>1060439283</integer>
 											<key>8</key>
@@ -252,29 +252,29 @@
 								<key>ParameterInfo</key>
 								<dict>
 									<key>10</key>
-									<integer>1133248512</integer>
+									<integer>1133903872</integer>
 									<key>2</key>
 									<integer>0</integer>
 									<key>15</key>
-									<integer>-1039138816</integer>
+									<integer>-1041235968</integer>
 									<key>3</key>
 									<integer>0</integer>
 									<key>11</key>
 									<integer>1157234688</integer>
 									<key>16</key>
-									<integer>-1050673152</integer>
+									<integer>-1052770304</integer>
 									<key>4</key>
 									<integer>0</integer>
 									<key>5</key>
 									<integer>0</integer>
 									<key>12</key>
-									<integer>1060655596</integer>
+									<integer>1055286886</integer>
 									<key>17</key>
-									<integer>-1067450368</integer>
+									<integer>-1069547520</integer>
 									<key>13</key>
-									<integer>1039516303</integer>
+									<integer>1041865114</integer>
 									<key>14</key>
-									<integer>-1065353216</integer>
+									<integer>-1063256064</integer>
 									<key>1</key>
 									<integer>0</integer>
 								</dict>
@@ -320,45 +320,45 @@
 									<key>18</key>
 									<integer>1</integer>
 									<key>10</key>
-									<integer>1138819072</integer>
+									<integer>1140457472</integer>
 									<key>19</key>
 									<integer>1</integer>
 									<key>11</key>
-									<integer>-1050673152</integer>
+									<integer>-1047527424</integer>
 									<key>12</key>
-									<integer>1067869798</integer>
+									<integer>1068708659</integer>
 									<key>1</key>
 									<integer>0</integer>
 									<key>20</key>
 									<integer>1</integer>
 									<key>2</key>
-									<integer>1133903872</integer>
+									<integer>1134559232</integer>
 									<key>13</key>
 									<integer>1094713344</integer>
 									<key>3</key>
-									<integer>1083179008</integer>
+									<integer>1082130432</integer>
 									<key>21</key>
 									<integer>0</integer>
 									<key>14</key>
 									<integer>-1043333120</integer>
 									<key>4</key>
-									<integer>-1046740992</integer>
+									<integer>-1047527424</integer>
 									<key>5</key>
-									<integer>1084227584</integer>
+									<integer>1078774989</integer>
 									<key>15</key>
 									<integer>1086324736</integer>
 									<key>6</key>
-									<integer>1098907648</integer>
+									<integer>1096810496</integer>
 									<key>16</key>
 									<integer>1117126671</integer>
 									<key>7</key>
-									<integer>-1044381696</integer>
+									<integer>-1045430272</integer>
 									<key>8</key>
-									<integer>1092616192</integer>
+									<integer>1090519040</integer>
 									<key>17</key>
 									<integer>1148846077</integer>
 									<key>9</key>
-									<integer>1086324736</integer>
+									<integer>1090519040</integer>
 								</dict>
 								<key>PatchbayInfo</key>
 								<dict>
@@ -415,11 +415,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1122369536</integer>
+											<integer>1124204544</integer>
 											<key>7</key>
-											<integer>1062836634</integer>
+											<integer>1063675494</integer>
 											<key>8</key>
-											<integer>1085905306</integer>
+											<integer>1083179008</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -543,11 +543,11 @@
 											<key>5</key>
 											<integer>4</integer>
 											<key>6</key>
-											<integer>1122369536</integer>
+											<integer>1124204544</integer>
 											<key>7</key>
-											<integer>1062836634</integer>
+											<integer>1063675494</integer>
 											<key>8</key>
-											<integer>1085905306</integer>
+											<integer>1083179008</integer>
 										</dict>
 										<dict>
 											<key>2</key>
@@ -740,11 +740,304 @@
 								<key>FunctionInfo</key>
 								<dict>
 									<key>DspFuncName</key>
-									<string>DspBuzzKill</string>
+									<string>Dsp2To4Splitter</string>
 									<key>DspFuncInstance</key>
 									<integer>6</integer>
 									<key>DspFuncProcessingIndex</key>
 									<integer>6</integer>
+								</dict>
+								<key>ParameterInfo</key>
+								<dict/>
+								<key>PatchbayInfo</key>
+								<dict>
+									<key>InputPort0</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>0</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>5</integer>
+										<key>SourcePortIndex</key>
+										<integer>0</integer>
+									</dict>
+									<key>InputPort1</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>1</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>5</integer>
+										<key>SourcePortIndex</key>
+										<integer>1</integer>
+									</dict>
+								</dict>
+							</dict>
+							<key>DspFunction7</key>
+							<dict>
+								<key>FunctionInfo</key>
+								<dict>
+									<key>DspFuncName</key>
+									<string>DspEqualization32</string>
+									<key>DspFuncInstance</key>
+									<integer>7</integer>
+									<key>DspFuncProcessingIndex</key>
+									<integer>7</integer>
+								</dict>
+								<key>ParameterInfo</key>
+								<dict>
+									<key>1</key>
+									<integer>0</integer>
+									<key>9</key>
+									<integer>0</integer>
+									<key>Filter</key>
+									<array>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>0</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>0</integer>
+											<key>6</key>
+											<integer>1133903872</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>0</integer>
+											<key>6</key>
+											<integer>1133903872</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>2</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1114636288</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>0</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>0</integer>
+											<key>6</key>
+											<integer>1133903872</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>0</integer>
+											<key>6</key>
+											<integer>1133903872</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>2</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1114636288</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+									</array>
+								</dict>
+								<key>PatchbayInfo</key>
+								<dict>
+									<key>InputPort0</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>0</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>6</integer>
+										<key>SourcePortIndex</key>
+										<integer>0</integer>
+									</dict>
+									<key>InputPort1</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>1</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>6</integer>
+										<key>SourcePortIndex</key>
+										<integer>1</integer>
+									</dict>
+								</dict>
+							</dict>
+							<key>DspFunction8</key>
+							<dict>
+								<key>FunctionInfo</key>
+								<dict>
+									<key>DspFuncName</key>
+									<string>DspEqualization32</string>
+									<key>DspFuncInstance</key>
+									<integer>8</integer>
+									<key>DspFuncProcessingIndex</key>
+									<integer>8</integer>
+								</dict>
+								<key>ParameterInfo</key>
+								<dict>
+									<key>1</key>
+									<integer>0</integer>
+									<key>9</key>
+									<integer>0</integer>
+									<key>Filter</key>
+									<array>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>0</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1135542272</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>0</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1135542272</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>0</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1135542272</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+										<dict>
+											<key>2</key>
+											<integer>1</integer>
+											<key>3</key>
+											<integer>1</integer>
+											<key>4</key>
+											<integer>0</integer>
+											<key>5</key>
+											<integer>1</integer>
+											<key>6</key>
+											<integer>1135542272</integer>
+											<key>7</key>
+											<integer>1060439283</integer>
+											<key>8</key>
+											<integer>-1069504319</integer>
+										</dict>
+									</array>
+								</dict>
+								<key>PatchbayInfo</key>
+								<dict>
+									<key>InputPort0</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>0</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>6</integer>
+										<key>SourcePortIndex</key>
+										<integer>2</integer>
+									</dict>
+									<key>InputPort1</key>
+									<dict>
+										<key>PortInstance</key>
+										<integer>1</integer>
+										<key>PortWidth</key>
+										<integer>1</integer>
+										<key>SourceFuncInstance</key>
+										<integer>6</integer>
+										<key>SourcePortIndex</key>
+										<integer>3</integer>
+									</dict>
+								</dict>
+							</dict>
+							<key>DspFunction9</key>
+							<dict>
+								<key>FunctionInfo</key>
+								<dict>
+									<key>DspFuncName</key>
+									<string>DspBuzzKill</string>
+									<key>DspFuncInstance</key>
+									<integer>9</integer>
+									<key>DspFuncProcessingIndex</key>
+									<integer>9</integer>
 								</dict>
 								<key>ParameterInfo</key>
 								<dict>
@@ -769,7 +1062,7 @@
 									<key>31</key>
 									<integer>1077045425</integer>
 									<key>14</key>
-									<integer>-1058013184</integer>
+									<integer>-1060110336</integer>
 									<key>40</key>
 									<integer>0</integer>
 									<key>23</key>
@@ -807,7 +1100,7 @@
 									<key>35</key>
 									<integer>1065353216</integer>
 									<key>18</key>
-									<integer>-1055391744</integer>
+									<integer>-1058013184</integer>
 									<key>44</key>
 									<integer>12</integer>
 									<key>27</key>
@@ -846,7 +1139,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>5</integer>
+										<integer>7</integer>
 										<key>SourcePortIndex</key>
 										<integer>0</integer>
 									</dict>
@@ -857,105 +1150,33 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>5</integer>
+										<integer>7</integer>
 										<key>SourcePortIndex</key>
 										<integer>1</integer>
 									</dict>
 								</dict>
 							</dict>
-							<key>DspFunction7</key>
-							<dict>
-								<key>FunctionInfo</key>
-								<dict>
-									<key>DspFuncName</key>
-									<string>DspXTC_2chIn_4chOut</string>
-									<key>DspFuncInstance</key>
-									<integer>7</integer>
-									<key>DspFuncProcessingIndex</key>
-									<integer>7</integer>
-								</dict>
-								<key>ParameterInfo</key>
-								<dict>
-									<key>10</key>
-									<integer>0</integer>
-									<key>2</key>
-									<integer>1092616192</integer>
-									<key>15</key>
-									<integer>1069208917</integer>
-									<key>3</key>
-									<integer>1120403456</integer>
-									<key>11</key>
-									<integer>0</integer>
-									<key>16</key>
-									<integer>1060823368</integer>
-									<key>4</key>
-									<integer>1147207680</integer>
-									<key>5</key>
-									<integer>1065353216</integer>
-									<key>12</key>
-									<integer>0</integer>
-									<key>6</key>
-									<integer>1174011904</integer>
-									<key>13</key>
-									<integer>1101004800</integer>
-									<key>7</key>
-									<integer>1050253722</integer>
-									<key>8</key>
-									<integer>1112014848</integer>
-									<key>14</key>
-									<integer>1065353216</integer>
-									<key>1</key>
-									<integer>0</integer>
-									<key>9</key>
-									<integer>0</integer>
-								</dict>
-								<key>PatchbayInfo</key>
-								<dict>
-									<key>InputPort0</key>
-									<dict>
-										<key>PortInstance</key>
-										<integer>0</integer>
-										<key>PortWidth</key>
-										<integer>1</integer>
-										<key>SourceFuncInstance</key>
-										<integer>6</integer>
-										<key>SourcePortIndex</key>
-										<integer>0</integer>
-									</dict>
-									<key>InputPort1</key>
-									<dict>
-										<key>PortInstance</key>
-										<integer>1</integer>
-										<key>PortWidth</key>
-										<integer>1</integer>
-										<key>SourceFuncInstance</key>
-										<integer>6</integer>
-										<key>SourcePortIndex</key>
-										<integer>1</integer>
-									</dict>
-								</dict>
-							</dict>
-							<key>DspFunction8</key>
+							<key>DspFunction10</key>
 							<dict>
 								<key>FunctionInfo</key>
 								<dict>
 									<key>DspFuncName</key>
 									<string>DspControlFreak4ch</string>
 									<key>DspFuncInstance</key>
-									<integer>8</integer>
+									<integer>10</integer>
 									<key>DspFuncProcessingIndex</key>
-									<integer>8</integer>
+									<integer>10</integer>
 								</dict>
 								<key>ParameterInfo</key>
 								<dict>
 									<key>7</key>
 									<integer>0</integer>
 									<key>3</key>
-									<integer>-1069547520</integer>
+									<integer>-1067450368</integer>
 									<key>8</key>
 									<integer>0</integer>
 									<key>4</key>
-									<integer>1094713344</integer>
+									<integer>1092616192</integer>
 									<key>9</key>
 									<integer>0</integer>
 									<key>5</key>
@@ -976,7 +1197,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>7</integer>
+										<integer>9</integer>
 										<key>SourcePortIndex</key>
 										<integer>0</integer>
 									</dict>
@@ -987,7 +1208,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>7</integer>
+										<integer>9</integer>
 										<key>SourcePortIndex</key>
 										<integer>1</integer>
 									</dict>
@@ -998,9 +1219,9 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>7</integer>
+										<integer>8</integer>
 										<key>SourcePortIndex</key>
-										<integer>2</integer>
+										<integer>0</integer>
 									</dict>
 									<key>InputPort3</key>
 									<dict>
@@ -1009,22 +1230,22 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>7</integer>
+										<integer>8</integer>
 										<key>SourcePortIndex</key>
-										<integer>3</integer>
+										<integer>1</integer>
 									</dict>
 								</dict>
 							</dict>
-							<key>DspFunction9</key>
+							<key>DspFunction11</key>
 							<dict>
 								<key>FunctionInfo</key>
 								<dict>
 									<key>DspFuncName</key>
 									<string>Dsp4ChOutput</string>
 									<key>DspFuncInstance</key>
-									<integer>9</integer>
+									<integer>11</integer>
 									<key>DspFuncProcessingIndex</key>
-									<integer>9</integer>
+									<integer>11</integer>
 								</dict>
 								<key>ParameterInfo</key>
 								<dict>
@@ -1074,7 +1295,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>8</integer>
+										<integer>10</integer>
 										<key>SourcePortIndex</key>
 										<integer>0</integer>
 									</dict>
@@ -1085,7 +1306,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>8</integer>
+										<integer>10</integer>
 										<key>SourcePortIndex</key>
 										<integer>1</integer>
 									</dict>
@@ -1096,7 +1317,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>8</integer>
+										<integer>10</integer>
 										<key>SourcePortIndex</key>
 										<integer>2</integer>
 									</dict>
@@ -1107,7 +1328,7 @@
 										<key>PortWidth</key>
 										<integer>1</integer>
 										<key>SourceFuncInstance</key>
-										<integer>8</integer>
+										<integer>10</integer>
 										<key>SourcePortIndex</key>
 										<integer>3</integer>
 									</dict>
