@@ -1,0 +1,47 @@
+name: Build AppleALC
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: macos-14
+    defaults:
+      run:
+        working-directory: AppleALC-A1398-Tuned
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Clone MacKernelSDK
+        run: |
+          if [ ! -d "MacKernelSDK" ]; then
+            git clone --depth 1 https://github.com/acidanthera/MacKernelSDK.git
+          fi
+
+      - name: Fetch Lilu
+        run: |
+          if [ ! -d "Lilu.kext" ]; then
+            curl -s https://api.github.com/repos/acidanthera/Lilu/releases/latest \
+              | grep "RELEASE.zip" | grep "browser_download_url" | cut -d '"' -f 4 \
+              | xargs curl -L -o lilu.zip
+            unzip -q lilu.zip
+          fi
+
+      - name: Pack layouts
+        run: |
+          chmod +x Tools/zlib_pack.command
+          ./Tools/zlib_pack.command
+
+      - name: Build AppleALC (Release)
+        run: |
+          xcodebuild -project AppleALC.xcodeproj -target AppleALC -configuration Release CODE_SIGN_IDENTITY="" CODE_SIGNING_REQUIRED=NO
+
+      - name: Upload kext artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: AppleALC-MacBook12-2015-Tuned
+          path: AppleALC-A1398-Tuned/build/Release/AppleALC.kext
