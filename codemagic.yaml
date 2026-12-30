@@ -11,9 +11,7 @@ workflows:
             git clone --depth 1 https://github.com/acidanthera/MacKernelSDK.git
           fi
           rm -rf Lilu.kext lilu.zip
-          curl -s https://api.github.com/repos/acidanthera/Lilu/releases/latest \
-            | grep "DEBUG.zip" | grep "browser_download_url" | cut -d '"' -f 4 \
-            | xargs curl -L -o lilu.zip
+          curl -fSL -o lilu.zip "https://github.com/acidanthera/Lilu/releases/download/1.7.2/Lilu-1.7.2-DEBUG.zip"
           unzip -q lilu.zip
       - name: Pack layouts
         script: |
