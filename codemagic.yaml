@@ -4,18 +4,17 @@ workflows:
     instance_type: mac_mini_m2
     max_build_duration: 15
     scripts:
-      - name: Clone MacKernelSDK and Lilu
+      - name: Clone MacKernelSDK and Lilu (DEBUG)
         script: |
           cd AppleALC-A1398-Tuned
           if [ ! -d "MacKernelSDK" ]; then
             git clone --depth 1 https://github.com/acidanthera/MacKernelSDK.git
           fi
-          if [ ! -d "Lilu.kext" ]; then
-            curl -s https://api.github.com/repos/acidanthera/Lilu/releases/latest \
-              | grep "RELEASE.zip" | grep "browser_download_url" | cut -d '"' -f 4 \
-              | xargs curl -L -o lilu.zip
-            unzip -q lilu.zip
-          fi
+          rm -rf Lilu.kext lilu.zip
+          curl -s https://api.github.com/repos/acidanthera/Lilu/releases/latest \
+            | grep "DEBUG.zip" | grep "browser_download_url" | cut -d '"' -f 4 \
+            | xargs curl -L -o lilu.zip
+          unzip -q lilu.zip
       - name: Pack layouts
         script: |
           cd AppleALC-A1398-Tuned
